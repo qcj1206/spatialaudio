@@ -1,16 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  A renderer for Object, HOA and DirectSpeaker streams.                   #*/
-/*#  Renderer                                                                #*/
-/*#  Copyright © 2020 Peter Stitt                                            #*/
-/*#                                                                          #*/
-/*#  Filename:      Renderer.cpp                                             #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          23/06/2020                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #include "Renderer.h"
 #include<type_traits>

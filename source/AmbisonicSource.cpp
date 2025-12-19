@@ -1,18 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Ambisonic C++ Library                                                   #*/
-/*#  AmbisonicSource - Ambisonic Source                                     #*/
-/*#  Copyright © 2007 Aristotel Digenis                                      #*/
-/*#  Copyright © 2017 Videolabs                                              #*/
-/*#                                                                          #*/
-/*#  Filename:      AmbisonicSource.cpp                                      #*/
-/*#  Version:       0.2                                                      #*/
-/*#  Date:          19/05/2007                                               #*/
-/*#  Author(s):     Aristotel Digenis                                        #*/
-/*#  Licence:       LGPL                                                     #*/
-/*#                                                                          #*/
-/*############################################################################*/
-
 
 #include "AmbisonicSource.h"
 #include <assert.h>

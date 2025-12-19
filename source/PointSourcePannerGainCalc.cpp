@@ -1,16 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Calculate the gains required for point source panning.                  #*/
-/*#  PointSourcePannerGainCalc - ADM Point Source Panner                    #*/
-/*#  Copyright © 2020 Peter Stitt                                            #*/
-/*#                                                                          #*/
-/*#  Filename:      PointSourcePannerGainCalc.cpp                            #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          23/06/2020                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #include "PointSourcePannerGainCalc.h"
 

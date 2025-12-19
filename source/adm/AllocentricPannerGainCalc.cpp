@@ -1,16 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Calculate the gains required for allocentric panning.                   #*/
-/*#  AllocentricPannerGainCalc - ADM Allocentric Panner                      #*/
-/*#                                                                          #*/
-/*#  Filename:      AllocentricPannerGainCalc.h                              #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          03/06/2024                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
-
 
 #include "adm/AllocentricPannerGainCalc.h"
 

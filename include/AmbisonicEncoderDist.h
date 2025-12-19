@@ -1,16 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Ambisonic C++ Library                                                   #*/
-/*#  AmbisonicEncoderDist - Ambisonic Encoder with distance                 #*/
-/*#  Copyright © 2007 Aristotel Digenis                                      #*/
-/*#                                                                          #*/
-/*#  Filename:      AmbisonicEncoderDist.h                                   #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          19/05/2007                                               #*/
-/*#  Author(s):     Aristotel Digenis                                        #*/
-/*#  Licence:       MIT                                                      #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 
 #ifndef SPATIALAUDIO_AMBISONIC_ENCODER_DIST_H

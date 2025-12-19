@@ -1,6 +1,28 @@
 #include <stdio.h>
 #include <cstdint>   // C++ ÍÆ¼ö
 
+
+#ifdef _WIN32
+#ifdef SPATIALAUDIO_COMPILATION
+#define SPATIALAUDIO_API __declspec(dllexport)
+#else
+#define SPATIALAUDIO_API __declspec(dllimport)
+#endif
+#else
+#define SPATIALAUDIO_API
+#endif
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+    SPATIALAUDIO_API struct WAVData* audioread(const char* filename);
+    SPATIALAUDIO_API void audiowrite(const char* filename, struct WAVData* audio_data);
+
+#ifdef __cplusplus
+}
+#endif
+
 struct WAVHeader {
     char chunkID[4];        
     uint32_t chunkSize;     
@@ -21,6 +43,6 @@ struct WAVData {
     uint8_t* sample;          
 };
 
-struct WAVData* audioread(const char* filename);
+//struct WAVData* audioread(const char* filename);
 
-void audiowrite(const char* filename, struct WAVData* audio_data);
+//void audiowrite(const char* filename, struct WAVData* audio_data);

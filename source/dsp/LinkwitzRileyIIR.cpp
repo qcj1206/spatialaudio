@@ -1,15 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  A simple Linkwitz-Riley IIR filter                                      #*/
-/*#                                                                          #*/
-/*#                                                                          #*/
-/*#  Filename:      LinkwitzRileyIIR.cpp                                     #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          03/04/2024                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #include "dsp/LinkwitzRileyIIR.h"
 #include <cmath>

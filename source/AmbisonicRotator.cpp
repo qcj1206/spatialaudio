@@ -1,17 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Ambisonic C++ Library                                                   #*/
-/*#  AmbisonicRotator - Ambisonic sound field rotation                      #*/
-/*#  Copyright © 2024 Videolabs                                              #*/
-/*#                                                                          #*/
-/*#  Filename:      AmbisonicRotator.h                                       #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          05/04/2024                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
-
 
 #include "AmbisonicRotator.h"
 #include <assert.h>

@@ -1,15 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Screen scaling and screen edge lock handling                            #*/
-/*#                                                                          #*/
-/*#                                                                          #*/
-/*#  Filename:      Screen.cpp                                               #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          30/10/2020                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #include "Screen.h"
 

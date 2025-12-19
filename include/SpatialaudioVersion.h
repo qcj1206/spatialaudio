@@ -1,11 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  libspatialaudio API version information                                 #*/
-/*#                                                                          #*/
-/*#  Author(s):     Marvin Scholz                                            #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #ifndef SPATIALAUDIO_VERSION_H
 #define SPATIALAUDIO_VERSION_H

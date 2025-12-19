@@ -1,16 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  ADM mapping rules for DirectSpeaker downmixing.                         #*/
-/*#								                                             #*/
-/*#  Copyright © 2020 Peter Stitt                                            #*/
-/*#                                                                          #*/
-/*#  Filename:      AdmMappingRules.h                                        #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          23/06/2020                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #include <cmath>
 

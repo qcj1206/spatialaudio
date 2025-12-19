@@ -1,14 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Apply a vector of gains to a mono input with interpolation              #*/
-/*#                                                                          #*/
-/*#  Filename:      GainInterp.cpp		                                     #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          30/10/2020                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #include "GainInterp.h"
 

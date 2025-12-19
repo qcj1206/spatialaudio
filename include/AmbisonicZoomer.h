@@ -1,18 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Ambisonic C++ Library                                                   #*/
-/*#  AmbisonicZoomer - Ambisonic Zoomer                                     #*/
-/*#  Copyright © 2007 Aristotel Digenis                                      #*/
-/*#  Copyright © 2017 Videolabs                                              #*/
-/*#                                                                          #*/
-/*#  Filename:      AmbisonicZoomer.h                                        #*/
-/*#  Version:       0.2                                                      #*/
-/*#  Date:          19/05/2007                                               #*/
-/*#  Author(s):     Aristotel Digenis, Peter Stitt                           #*/
-/*#  Licence:       LGPL (+ Proprietary)                                     #*/
-/*#                                                                          #*/
-/*############################################################################*/
-
 
 #ifndef SPATIALAUDIO_AMBISONIC_ZOOMER_H
 #define SPATIALAUDIO_AMBISONIC_ZOOMER_H

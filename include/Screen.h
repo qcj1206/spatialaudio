@@ -1,15 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Screen scaling and screen edge lock handling                            #*/
-/*#								                                             #*/
-/*#                                                                          #*/
-/*#  Filename:      Screen.h												 #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          30/10/2020                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #ifndef SPATIALAUDIO_SCREEN_H
 #define SPATIALAUDIO_SCREEN_H

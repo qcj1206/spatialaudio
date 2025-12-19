@@ -1,16 +1,4 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Ambisonic C++ Library                                                   #*/
-/*#  AmbisonicAllRAD - Ambisonic AllRAD decoder                             #*/
-/*#  Copyright © 2024 Videolabs                                              #*/
-/*#                                                                          #*/
-/*#  Filename:      AmbisonicAllRAD.h                                        #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          23/05/2024                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL                                                     #*/
-/*#                                                                          #*/
-/*############################################################################*/
+
 
 
 #ifndef SPATIALAUDIO_AMBISONIC_ALLRAD_H

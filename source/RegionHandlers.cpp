@@ -1,15 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Region handlers for the point source panner                             #*/
-/*#  Copyright © 2020 Peter Stitt                                            #*/
-/*#                                                                          #*/
-/*#  Filename:      AdmRegionHandlers.cpp                                    #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          23/06/2020                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #include "RegionHandlers.h"
 #include<string>

@@ -1,14 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  A polar extent panner													 #*/
-/*#                                                                          #*/
-/*#  Filename:      PolarExtentPanner.h	                                     #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          21/10/2020                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #ifndef SPATIALAUDIO_ADM_POLAR_EXTENT_H
 #define SPATIALAUDIO_ADM_POLAR_EXTENT_H

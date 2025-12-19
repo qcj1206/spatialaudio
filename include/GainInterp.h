@@ -1,14 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Apply a vector of gains to a mono input with interpolation              #*/
-/*#                                                                          #*/
-/*#  Filename:      GainInterp.h		                                     #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          30/10/2020                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #ifndef SPATIALAUDIO_GAIN_INTERP_H
 #define SPATIALAUDIO_GAIN_INTERP_H

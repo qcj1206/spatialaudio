@@ -1,16 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Calculate the gain vector to spatialise a DirectSpeaker channel.        #*/
-/*#  DirectSpeakersGainCalc                                                  #*/
-/*#  Copyright © 2020 Peter Stitt                                            #*/
-/*#                                                                          #*/
-/*#  Filename:      DirectSpeakersGainCalc.h                                 #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          23/06/2020                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #ifndef SPATIALAUDIO_ADM_DIRECT_SPEAKER_GAIN_CALC_H
 #define SPATIALAUDIO_ADM_DIRECT_SPEAKER_GAIN_CALC_H

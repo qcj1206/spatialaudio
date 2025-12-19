@@ -1,15 +1,4 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Calculate the gains required for allocentric extent panning.            #*/
-/*#  AllocentricExtent - ADM Allocentric Extent Panner                       #*/
-/*#                                                                          #*/
-/*#  Filename:      AllocentricExtent.h                                      #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          03/06/2024                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
+
 
 #ifndef SPATIALAUDIO_ADM_ALLOCENTRIC_EXTENT_H
 #define SPATIALAUDIO_ADM_ALLOCENTRIC_EXTENT_H

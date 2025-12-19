@@ -1,11 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Helpers to mark exported API symbols                                    #*/
-/*#                                                                          #*/
-/*#  Author(s):     Marvin Scholz                                            #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #ifndef SPATIALAUDIO_API_H
 #define SPATIALAUDIO_API_H

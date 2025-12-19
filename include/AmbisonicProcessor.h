@@ -1,18 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Ambisonic C++ Library                                                   #*/
-/*#  AmbisonicProcessor - Ambisonic Processor                               #*/
-/*#  Copyright © 2007 Aristotel Digenis                                      #*/
-/*#  Copyright © 2017 Videolabs                                              #*/
-/*#                                                                          #*/
-/*#  Filename:      AmbisonicProcessor.h                                     #*/
-/*#  Version:       0.2                                                      #*/
-/*#  Date:          19/05/2007                                               #*/
-/*#  Author(s):     Aristotel Digenis, Peter Stitt                           #*/
-/*#  Licence:       LGPL (+ Proprietary)                                     #*/
-/*#                                                                          #*/
-/*############################################################################*/
-
 
 #ifndef SPATIALAUDIO_AMBISONIC_PROCESSOR_H
 #define SPATIALAUDIO_AMBISONIC_PROCESSOR_H

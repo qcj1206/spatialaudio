@@ -1,16 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Positions of speakers in layouts using ADM Cartesian coordinates        #*/
-/*#								                                             #*/
-/*#  Copyright © 2025 Peter Stitt                                            #*/
-/*#                                                                          #*/
-/*#  Filename:      CartesianLoudspeakerLayouts.h                            #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          10/09/2025                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #ifndef SPATIALAUDIO_ADM_CARTESIAN_LOUDSPEAKER_LAYOUTS_H
 #define SPATIALAUDIO_ADM_CARTESIAN_LOUDSPEAKER_LAYOUTS_H

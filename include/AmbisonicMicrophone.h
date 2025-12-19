@@ -1,17 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Ambisonic C++ Library                                                   #*/
-/*#  AmbisonicMicrophone - Ambisonic Microphone                             #*/
-/*#  Copyright © 2007 Aristotel Digenis                                      #*/
-/*#                                                                          #*/
-/*#  Filename:      AmbisonicMicrophone.h                                    #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          19/05/2007                                               #*/
-/*#  Author(s):     Aristotel Digenis                                        #*/
-/*#  Licence:       MIT                                                      #*/
-/*#                                                                          #*/
-/*############################################################################*/
-
 
 #ifndef SPATIALAUDIO_AMBISONIC_MICROPHONE_H
 #define SPATIALAUDIO_AMBISONIC_MICROPHONE_H

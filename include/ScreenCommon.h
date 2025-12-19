@@ -1,15 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Some common elements related to the screen                              #*/
-/*#                                                                          #*/
-/*#                                                                          #*/
-/*#  Filename:      ScreenCommon.h                                           #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          30/10/2020                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #ifndef SPATIALAUDIO_SCREEN_COMMON_H
 #define SPATIALAUDIO_SCREEN_COMMON_H

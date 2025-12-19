@@ -1,17 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Ambisonic C++ Library                                                   #*/
-/*#  AmbisonicShelfFilters - Ambisonic psychoactic optimising filters       #*/
-/*#  Copyright © 2020 Videolabs                                              #*/
-/*#                                                                          #*/
-/*#  Filename:      AmbisonicShelfFilters.cpp                                #*/
-/*#  Version:       0.2                                                      #*/
-/*#  Date:          23/03/2020                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL                                                     #*/
-/*#                                                                          #*/
-/*############################################################################*/
-
 
 #include "AmbisonicShelfFilters.h"
 #include "AmbisonicPsychoacousticFilters.h"

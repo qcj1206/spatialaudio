@@ -1,14 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  A gain calculator with ADM metadata with speaker or HOA output          #*/
-/*#                                                                          #*/
-/*#  Filename:      ObjectGainCalculator.h	                                 #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          28/10/2020                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #ifndef SPATIALAUDIO_ADM_GAIN_CALCULATOR_H
 #define SPATIALAUDIO_ADM_GAIN_CALCULATOR_H

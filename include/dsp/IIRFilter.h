@@ -1,15 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  A biquad IIR filter with options for low- and high-pass                 #*/
-/*#                                                                          #*/
-/*#                                                                          #*/
-/*#  Filename:      IIRFilter.h                                              #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          03/04/2024                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #ifndef SPATIALAUDIO_DSP_IIR_FILTER_H
 #define SPATIALAUDIO_DSP_IIR_FILTER_H

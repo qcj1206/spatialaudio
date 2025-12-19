@@ -1,15 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Cartesian and polar coordinates                                         #*/
-/*#								                                             #*/
-/*#                                                                          #*/
-/*#  Filename:      Coordinates.h                                            #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          23/06/2020                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #ifndef SPATIALAUDIO_COORDINATES_H
 #define SPATIALAUDIO_COORDINATES_H

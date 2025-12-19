@@ -1,15 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  A simple Linkwitz-Riley IIR filter                                      #*/
-/*#                                                                          #*/
-/*#                                                                          #*/
-/*#  Filename:      LinkwitzRileyIIR.h                                       #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          03/04/2024                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #ifndef SPATIALAUDIO_DSP_LINKWITZ_RILEY_IIR_H
 #define SPATIALAUDIO_DSP_LINKWITZ_RILEY_IIR_H

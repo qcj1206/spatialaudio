@@ -1,16 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Calculate the gains required for point source panning.                  #*/
-/*#  CAdmPointSourcePannerGainCalc - ADM Point Source Panner                 #*/
-/*#  Copyright © 2020 Peter Stitt                                            #*/
-/*#                                                                          #*/
-/*#  Filename:      AdmPointSourcePannerGainCalc.h                           #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          23/06/2020                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #ifndef SPATIALAUDIO_POINT_SOURCE_PANNER_GAIN_CALC_H
 #define SPATIALAUDIO_POINT_SOURCE_PANNER_GAIN_CALC_H

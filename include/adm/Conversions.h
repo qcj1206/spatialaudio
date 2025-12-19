@@ -1,15 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  ADM metadata conversions                                                #*/
-/*#								                                             #*/
-/*#                                                                          #*/
-/*#  Filename:      AdmConversions.h                                         #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          30/10/2020                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #ifndef SPATIALAUDIO_ADM_CONVERSIONS_H
 #define SPATIALAUDIO_ADM_CONVERSIONS_H

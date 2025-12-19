@@ -1,14 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  A polar extent panner													 #*/
-/*#                                                                          #*/
-/*#  Filename:      PolarExtentPanner.h	                                     #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          21/10/2020                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #include "adm/PolarExtent.h"
 

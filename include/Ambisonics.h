@@ -1,16 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Ambisonic C++ Library                                                   #*/
-/*#  Copyright © 2007 Aristotel Digenis                                      #*/
-/*#                                                                          #*/
-/*#  Filename:      Ambisonics.h                                             #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          19/05/2007                                               #*/
-/*#  Author(s):     Aristotel Digenis                                        #*/
-/*#  Licence:       MIT                                                      #*/
-/*#                                                                          #*/
-/*############################################################################*/
-
 
 #ifndef SPATIALAUDIO_AMBISONICS_H
 #define SPATIALAUDIO_AMBISONICS_H

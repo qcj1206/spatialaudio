@@ -1,15 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Pan mono objects on a speaker layout in real-time.                      #*/
-/*#  Copyright © 2025 Peter Stitt                                            #*/
-/*#                                                                          #*/
-/*#  Filename:      ObjectPanner.cpp                                         #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          10/09/2025                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #ifndef SPATIALAUDIO_OBJECT_PANNER_H
 #define SPATIALAUDIO_OBJECT_PANNER_H

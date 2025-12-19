@@ -1,16 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Ambisonic C++ Library                                                   #*/
-/*#  AmbisonicAllRAD - Ambisonic AllRAD decoder                             #*/
-/*#  Copyright © 2024 Videolabs                                              #*/
-/*#                                                                          #*/
-/*#  Filename:      AmbisonicAllRAD.cpp                                      #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          23/05/2024                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL                                                     #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #include "AmbisonicAllRAD.h"
 #include "PointSourcePannerGainCalc.h"

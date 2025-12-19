@@ -1,17 +1,4 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Ambisonic C++ Library                                                   #*/
-/*#  AmbisonicBinauralizer - Ambisonic Binauralizer                         #*/
-/*#  Copyright © 2007 Aristotel Digenis                                      #*/
-/*#  Copyright © 2017 Videolabs                                              #*/
-/*#                                                                          #*/
-/*#  Filename:      AmbisonicBinauralizer.h                                  #*/
-/*#  Version:       0.2                                                      #*/
-/*#  Date:          19/05/2007                                               #*/
-/*#  Author(s):     Aristotel Digenis, Peter Stitt                           #*/
-/*#  Licence:       LGPL                                                     #*/
-/*#                                                                          #*/
-/*############################################################################*/
+
 
 
 #ifndef SPATIALAUDIO_AMBISONIC_BINAURALIZER_H

@@ -1,17 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  Ambisonic C++ Library                                                   #*/
-/*#  AmbisonicOptimFilters - Ambisonic psychoactic optimising filters       #*/
-/*#  Copyright © 2024 Videolabs                                              #*/
-/*#                                                                          #*/
-/*#  Filename:      AmbisonicOptimFilters.h                                  #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          03/04/2024                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
-
 
 #ifndef SPATIALAUDIO_AMBISONIC_OPTIM_FILTERS_H
 #define SPATIALAUDIO_AMBISONIC_OPTIM_FILTERS_H

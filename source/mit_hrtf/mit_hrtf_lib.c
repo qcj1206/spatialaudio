@@ -1,16 +1,4 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  MIT HRTF C Library                                                      #*/
-/*#  Copyright � 2007 Aristotel Digenis                                      #*/
-/*#                                                                          #*/
-/*#  Filename:  mit_hrtf_lib.c                                               #*/
-/*#  Version:   0.1                                                          #*/
-/*#  Date:      04/05/2007                                                   #*/
-/*#  Author(s): Aristotel Digenis                                            #*/
-/*#  Credit:    Bill Gardner and Keith Martin                                #*/
-/*#  Licence:   MIT                                                          #*/
-/*#                                                                          #*/
-/*############################################################################*/
+
 
 #include "SpatialaudioConfig.h"
 

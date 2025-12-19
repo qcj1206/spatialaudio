@@ -1,15 +1,3 @@
-/*############################################################################*/
-/*#                                                                          #*/
-/*#  A biquad IIR filter with options for low- and high-pass                 #*/
-/*#                                                                          #*/
-/*#                                                                          #*/
-/*#  Filename:      IIRFilter.cpp                                            #*/
-/*#  Version:       0.1                                                      #*/
-/*#  Date:          03/04/2024                                               #*/
-/*#  Author(s):     Peter Stitt                                              #*/
-/*#  Licence:       LGPL + proprietary                                       #*/
-/*#                                                                          #*/
-/*############################################################################*/
 
 #include "dsp/IIRFilter.h"
 #include "Tools.h" // for M_PI
